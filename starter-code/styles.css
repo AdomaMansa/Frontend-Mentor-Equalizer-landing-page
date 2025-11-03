@@ -1,0 +1,254 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: rgb(250, 245, 235); 
+    max-width: 100%;  
+    font-family: "poppins",sans-serif;
+    background-image: url(./assets/bg-main-desktop.png);
+    background-size: cover; 
+}
+.main{
+    margin: 150px; 
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: auto;
+    place-content: center; 
+}
+.main-part{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 50px;
+
+}
+.pattern-1{
+    margin-top: -170px;
+}
+
+.navbar{
+   margin-top: -120px;
+}
+
+.content-box{
+    margin-top: -80px;
+}
+.text-box{
+    margin-top: 40px;
+
+}
+
+.main-grid-item-1{
+    display: grid;
+    grid-template-columns: auto;
+    font-family: "poppins",sans-serif;  
+    gap: 50px;
+ 
+}
+
+h1{
+    font-size: 72px;
+    width: 800px;
+}
+
+p{
+    font-size: 13px;   
+}
+
+.main-grid-item-2{
+    margin-top: 250px;
+    display: grid;
+    grid-template-columns: auto;
+}
+.pattern-2{
+    display: grid;
+    grid-template-columns: auto;
+    justify-content: center;
+}
+
+.card{   
+    width: 900px;
+    height: 450px;
+    border: none;
+    background-color: rgb(26, 26, 42);
+    border-radius: 8px;
+    margin-top: -50px;
+
+}
+.phone-premium-container{
+    display: grid;
+    grid-template-columns: auto auto;
+    margin-top: -370px;
+    justify-content: space-evenly;
+    gap: -20px;
+}
+.phone{ 
+    margin-top: -100px;
+
+}
+.premium{
+    background-color: rgb(246, 121, 76);
+    width: 380px;
+    height: 450px;
+    border: none;
+    border-radius: 10px;
+    color: rgb(23, 19, 26);
+    margin-top: 70px;
+}
+
+h3{
+    font-size: 21px;
+    margin: 40px;
+}
+.text{
+    margin: 40px;
+    line-height: 1.8; 
+    font-size: 13px;
+    font-weight: 100;
+    color:rgb(26, 26, 42);
+}
+
+h2{
+    font-size: 45px;
+    margin: 40px;
+    margin-top: -10px;
+}
+
+span{
+    font-size: 10px;
+    font-weight: 200;
+    margin-top: -10px;  
+}
+
+.btn{
+    display: grid;
+    grid-template-columns: auto;
+    gap: 10px;
+    width: 300px;
+    height: 100px;
+    border-radius: 8px;
+    margin: 40px;
+    margin-top: 20px; 
+}
+
+.btn-1{  
+    background-color: rgb(26, 26, 42); 
+    color: white;
+    place-content: center;
+    border-radius: 10px;
+    border: none;
+}
+.btn-2{
+    background-color: white;
+    color: rgb(26, 26, 42);
+    place-content: center;
+    border-radius: 10px;
+    border: none;
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    justify-content: space-between;
+    color: rgb(26, 26, 42);
+    margin-top: 250px;
+}
+
+.icons-box{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    gap: 40px;
+    margin-left: 150px;
+}
+
+.footer-text{
+    line-height: 1.8;
+}
+
+
+/*------------------------------MEDIA QUERIES-----------------------*/
+
+@media screen and (max-width: 500px){
+.main{
+    margin: 20px; 
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: auto;
+    place-content: start; 
+}
+
+.main-grid-item-1{
+    display: grid;
+    grid-template-columns: auto;
+    font-family: "poppins",sans-serif;  
+    gap: 20px;  
+
+}
+.pattern-1{
+    display: none;
+}
+.navbar{
+   margin-top: 40px;
+}
+h1{
+    font-size: 50px;
+    width: 400px;
+}
+.content-box{
+    margin-top: 50px;
+}
+
+.card{   
+    width: 450px;
+    height: 450px;
+    border: none;
+    background-color: rgb(26, 26, 42);
+    border-radius: 8px;
+    margin-top: -50px;
+}
+.phone-premium-container{
+    display: grid;
+    grid-template-columns: auto ;
+    margin-top: -600px;
+    place-content: center;
+    gap: 20px;
+}
+.phone{ 
+    margin-top: 100px;
+    margin-left: 60px;
+}
+.premium{
+    background-color: rgb(246, 121, 76);
+    width: 450px;
+    height: 450px;
+    border: none;
+    border-radius: 10px;
+    color: rgb(23, 19, 26);
+    margin-top: 58px;
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: auto;
+    color: rgb(26, 26, 42);
+    margin-top: 550px;
+}
+
+.icons-box{
+    display: grid;
+    grid-template-rows: auto;
+    gap: 0;
+    margin-top: 40px;
+    margin-left: 5px;
+}
+
+.footer-text{
+    line-height: 1.8;
+    margin-top: 40px;
+}
+}
+
+    
+
